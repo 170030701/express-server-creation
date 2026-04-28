@@ -1,3 +1,23 @@
 {
-  "type": "commonjs"
+  "name": "express-server-creation",
+  "version": "1.0.0",
+  "description": "creating a basic express serve",
+  "homepage": "https://github.com/170030701/express-server-creation#readme",
+  "bugs": {
+    "url": "https://github.com/170030701/express-server-creation/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/170030701/express-server-creation.git"
+  },
+  "license": "ISC",
+  "author": "Jaswanth",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
